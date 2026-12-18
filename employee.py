@@ -4,3 +4,5 @@ class Employee:
         self.name = name
     def show(self):
         print(self.name)
+    def get_id(self):
+        return self.emp_id
